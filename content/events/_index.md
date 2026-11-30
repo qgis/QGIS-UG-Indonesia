@@ -62,6 +62,8 @@ Pantau terus pengumuman lokakarya mendatang.
 
 ## Acara Sebelumnya
 
+{{< past-events >}}
+
 ### Meetup #2 — 20 Maret 2021 (Virtual via Zoom)
 
 ![Meetup #2](/img/meetup-2.jpg)

@@ -1,0 +1,12 @@
+{{ range (.Page.Pages.ByParam "eventDate").Reverse }}
+{{ if lt (time .Params.eventDate).Unix now.Unix }}
+<div class="container rich has-right rounded">
+    <div class="cont coloring-2">
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Description }}</p>
+        <a class="button is-primary1" href="{{ .RelPermalink }}"><span>Selengkapnya</span></a>
+    </div>
+    <div class="rich-right"><img src="{{ .Params.thumbnail | default "/img/meetup-2.jpg" }}" alt="{{ .Title }}"></div>
+</div>
+{{ end }}
+{{ end }}
