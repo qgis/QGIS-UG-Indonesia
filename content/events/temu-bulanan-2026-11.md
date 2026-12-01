@@ -1,5 +1,5 @@
 ---
-title: "Temu Bulanan QGIS Indonesia"
+title: "Temu Bulanan QGIS Indonesia November 2026"
 description: "Jumat, 6 November 2026, 16:30–17:00 WIB · Online via Google Meet"
 date: 2026-11-02
 eventDate: 2026-11-06T16:30:00+07:00
@@ -12,7 +12,7 @@ sidebar: true
 
 {{< content-start >}}
 
-# Temu Bulanan QGIS Indonesia
+# Temu Bulanan QGIS Indonesia November 2026
 
 ![Temu Bulanan QGIS Indonesia, Jumat 6 November 2026, 16:30–17:00 WIB](/img/events/temu-bulanan-2026-11.png)
 
