@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        width: 1080px; height: 1080px; position: relative; overflow: hidden;
+        background: #fff; font-family: "Noto Sans", "Open Sans", sans-serif; font-weight: 700;
+        color: #589632;
+    }
+    .stripes { position: absolute; top: 0; right: 0; width: 260px; height: 260px; }
+    .header { position: absolute; top: 40px; left: 40px; display: flex; align-items: flex-end; }
+    .logo { width: 322px; height: 100px; background: url("{{logo}}") no-repeat -69px -62px / 460px auto; }
+    .header span { font-size: 44px; color: #589632; margin: 0 0 0 38px; }
+    .gradient {
+        background: linear-gradient(180deg, #93b023, #589632);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    h1 { position: absolute; top: 240px; left: 72px; font-size: 150px; line-height: 0.98; letter-spacing: 4px; font-weight: 800; }
+    .subtitle { position: absolute; top: 562px; left: 78px; font-size: 36px; color: #589632; }
+    .date {
+        position: absolute; top: 640px; left: 70px; width: 400px; height: 230px; border-radius: 22px;
+        background: linear-gradient(135deg, #93b023, #589632); color: #fff; padding: 32px 30px;
+    }
+    .date .day { color: #f0e64a; font-size: 30px; }
+    .date .big { font-size: 60px; margin: 6px 0 14px; }
+    .date .time { font-size: 28px; }
+    .agenda { position: absolute; top: 636px; left: 520px; width: 520px; }
+    .agenda h2 { font-size: 30px; letter-spacing: 1px; margin-bottom: 10px; }
+    .agenda h2.special { color: #ee7913; }
+    .agenda ul { list-style: none; margin-bottom: 14px; }
+    .agenda li { font-size: 29px; color: #3f6f26; line-height: 1.5; padding-left: 34px; position: relative; }
+    .agenda li::before {
+        content: ""; position: absolute; left: 4px; top: 17px; width: 15px; height: 15px; border-radius: 50%;
+        background: #93b023;
+    }
+    .agenda ul.special li::before { background: #ee7913; }
+    .bar { position: absolute; bottom: 130px; left: 0; width: 100%; height: 10px; display: flex; }
+    .bar div { flex: 1; }
+    .footer {
+        position: absolute; bottom: 0; left: 0; width: 100%; height: 130px; background: #589632;
+        display: flex; justify-content: space-between; align-items: center; padding: 0 70px; font-size: 36px; color: #fff;
+    }
+    .footer .url { color: #f0e64a; }
+</style>
+</head>
+<body>
+    <svg class="stripes" viewBox="0 0 260 260">
+        <g stroke-width="30">
+            <line x1="0" y1="-20" x2="280" y2="260" stroke="#ee7913" />
+            <line x1="62" y1="-20" x2="280" y2="198" stroke="#f0e64a" />
+            <line x1="124" y1="-20" x2="280" y2="136" stroke="#589632" />
+        </g>
+    </svg>
+    <div class="header"><div class="logo"></div><span>Indonesia</span></div>
+    <h1 class="gradient">TEMU<br>BULANAN</h1>
+    <div class="subtitle">Komunitas QGIS Indonesia</div>
+    <div class="date">
+        <div class="day">{{day}}</div>
+        <div class="big">{{date}}</div>
+        <div class="time">{{time}}</div>
+    </div>
+    <div class="agenda">
+        <h2 class="special">AGENDA SPESIAL</h2>
+        <ul class="special">{{special}}</ul>
+        <h2>AGENDA RUTIN</h2>
+        <ul>{{routine}}</ul>
+    </div>
+    <div class="bar"><div style="background:#ee7913"></div><div style="background:#f0e64a"></div><div style="background:#93b023"></div></div>
+    <div class="footer"><span>{{location}}</span><span class="url">id.qgis.org/events</span></div>
+</body>
+</html>
