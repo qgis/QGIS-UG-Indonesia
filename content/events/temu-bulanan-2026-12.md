@@ -31,8 +31,10 @@ Temu Bulanan kedua, diagendakan setiap Jumat pertama tiap bulan.
 - Hasil AGM QGIS
 - Bahas QGIS 4.4
 
-{{< button class = "is-primary1" link = "https://meet.google.com/bzp-yqxx-ycr" text = "Gabung Google Meet" >}}
+## Laporan kegiatan
 
-{{< add-to-calendar >}}
+- **Peserta:** sekitar 12–15 orang
+- **Rekaman:** [Tonton di YouTube](https://youtu.be/tCZVHhPFRa8)
+- **Materi:** [Slide presentasi](https://ismailsunni.id/slides/temu-bulanan-2026-12/)
 
 {{< content-end >}}
